@@ -1,6 +1,14 @@
 {
   "home_url": "https://www.gvnvh18z.com/",
   "notice": { "id": "tb1", "title": "Thông báo", "text": "test", "link": "" },
-  "update": { "version_code": 2, "version_name": "0.1.1", "url": "", "note": "" },
+  "update": {
+    "version_code": 37,
+    "version_name": "0.9.9",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.9/GVNVH18Player-0.9.9.apk",
+    "size": 79609003,
+    "sha256": "12026fbb6114f00b96183ce221dc5aebd5cbd65594fec8ae1bc51b53ed32c0e5",
+    "note": "- Chơi được nhiều game RPG Maker hơn (sửa lỗi require, thiếu ảnh/âm thanh)\n- Nút tăng tốc 2×/3× cho RPG Maker\n- Cập nhật ngay trong app",
+    "min_version_code": 0
+  },
   "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-1.0/GVNUnityRuntime-1.0.apk"
 }
