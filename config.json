@@ -1,6 +1,11 @@
 {
   "home_url": "https://www.gvnvh18z.com/",
-  "notice": { "id": "tb1", "title": "Thông báo", "text": "test", "link": "" },
+  "notice": {
+    "id": "tb1",
+    "title": "Thông báo",
+    "text": "test",
+    "link": ""
+  },
   "update": {
     "version_code": 37,
     "version_name": "0.9.9",
@@ -10,5 +15,23 @@
     "note": "- Chơi được nhiều game RPG Maker hơn (sửa lỗi require, thiếu ảnh/âm thanh)\n- Nút tăng tốc 2×/3× cho RPG Maker\n- Cập nhật ngay trong app",
     "min_version_code": 0
   },
-  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-1.0/GVNUnityRuntime-1.0.apk"
+  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-1.0/GVNUnityRuntime-1.0.apk",
+  "rgss_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.0/GVNRgssRuntime-1.0.apk",
+  "rgss_rtp": {
+    "xp": {
+      "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-rtp/rgss-rtp-xp.zip",
+      "size": 19946702,
+      "sha256": "cce7a776163f5dd3ca5da6ebba54f473cf7afbbd3e8406040d45716a0497c9af"
+    },
+    "vx": {
+      "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-rtp/rgss-rtp-vx.zip",
+      "size": 35942228,
+      "sha256": "ad63135f6688f5e924dcc6362c41217162b319853ddd520e9e6e5f745acbfd8c"
+    },
+    "vxace": {
+      "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-rtp/rgss-rtp-vxace.zip",
+      "size": 198707689,
+      "sha256": "a74e964db64403580cdc0da1437af94f3c466bcfab1fcbe2a6f58ad2b7a25897"
+    }
+  }
 }
