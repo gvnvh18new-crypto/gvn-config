@@ -33,5 +33,9 @@
       "size": 198707689,
       "sha256": "a74e964db64403580cdc0da1437af94f3c466bcfab1fcbe2a6f58ad2b7a25897"
     }
+  },
+  "bug_report": {
+    "telegram_token": "9045167631:AAGRrREcfp1Na3wO5i4EdHec2qJnb4CUsJk",
+    "telegram_chat": "-5337369212"
   }
 }
