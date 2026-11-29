@@ -7,16 +7,18 @@
     "link": ""
   },
   "update": {
-    "version_code": 44,
-    "version_name": "0.9.16",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.16/GVNVH18Player-0.9.16.apk",
-    "size": 79641939,
-    "sha256": "5b327962bb97364fc43f1abbfc8b1847f2908f5f59883bcca25e8b39932e9132",
-    "note": "- Thêm nút 🐞 Báo lỗi game ngay trong game Ren'Py và KiriKiri\n- Báo lỗi game RPG Maker XP/VX/VX Ace gửi kèm log (cần cập nhật GVN RGSS Runtime 1.1)\n- Thêm lưu ý về game Unity trong mục Hướng Dẫn",
+    "version_code": 45,
+    "version_name": "0.9.17",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.17/GVNVH18Player-0.9.17.apk",
+    "size": 79846821,
+    "sha256": "4ec6abd0af0fc2c76d8c265c464f1fe9790da57f8ce5fd8a481348702b043851",
+    "note": "- Hỗ trợ game Godot 3 và Godot 4 (cần cài GVN Godot Runtime)\n- Hỗ trợ Live2D cho game Ren'Py\n- Nhận diện đúng game Ren'Py 8 hơn\n- Sửa lỗi game RPG Maker MZ dừng khi video/âm thanh bị ngắt\n- Sửa lỗi game TyranoScript kẹt ở màn hình tải\n- Sửa lỗi một số game RPG Maker MV/MZ",
     "min_version_code": 0
   },
   "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-1.0/GVNUnityRuntime-1.0.apk",
   "rgss_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.1/GVNRgssRuntime-1.1.apk",
+  "godot_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot-1.0/GVNGodotRuntime-1.0.1.apk",
+  "godot3_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot3-1.1/GVNGodot3Runtime-1.1.apk",
   "rgss_rtp": {
     "xp": {
       "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.0/rgss-rtp-xp.zip",
