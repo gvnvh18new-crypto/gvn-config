@@ -7,12 +7,12 @@
     "link": ""
   },
   "update": {
-    "version_code": 41,
-    "version_name": "0.9.13",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.13/GVNVH18Player-0.9.13.apk",
-    "size": 79629651,
-    "sha256": "329ab5ed7a4aef518a2b836ae2754dbe0ffd6519e305795d5e0af429d69fa7f8",
-    "note": "- Sửa lỗi mất tiếng game RPG Maker MV\n- Tải game nhanh hơn (tải nhiều luồng, Gofile/Yandex), tạm dừng/tiếp tục/hủy\n- Thông báo tải xong / tải lỗi, tự thêm game vào thư viện\n- Số đếm file đã tải trên nút ⋮",
+    "version_code": 43,
+    "version_name": "0.9.15",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.15/GVNVH18Player-0.9.15.apk",
+    "size": 79641939,
+    "sha256": "ece0582790645ca5e3f15cb673c9cc19e320e37deeb05f345001b712e504cd84",
+    "note": "- Sửa lỗi không vào được một số game Ren'Py 8 (vd. Summertime Saga)\n- Thêm nút 🐞 Báo lỗi game (trong game: nút ☰; ngoài thư viện: nhấn giữ game)\n- Thêm hướng dẫn báo lỗi trong mục Hướng Dẫn",
     "min_version_code": 0
   },
   "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-1.0/GVNUnityRuntime-1.0.apk",
