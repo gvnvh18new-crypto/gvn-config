@@ -7,11 +7,11 @@
     "link": ""
   },
   "update": {
-    "version_code": 49,
-    "version_name": "0.9.21",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.21/GVNVH18Player-0.9.21.apk",
+    "version_code": 50,
+    "version_name": "0.9.22",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.22/GVNVH18Player-0.9.22.apk",
     "size": 79850917,
-    "sha256": "8ebef7d1f6b708a989c171d56c51faa1ea045f373d89cd5ee86d7643a493a10e",
+    "sha256": "21bce7d40610bdf12ab22c55955eca1a2b1dd06880eb8147f2635d35224d3f44",
     "note": "- Sửa lỗi game Ren'Py 8 bị đứng hình khi lưu (ví dụ AvertonMethod)\n- Hỗ trợ game Godot 3 và Godot 4 (cần cài GVN Godot Runtime)\n- Hỗ trợ Live2D cho game Ren'Py\n- Nhận diện đúng game Ren'Py 8 hơn\n- Sửa lỗi game Unity 6 không chạm/bấm được (cần cập nhật GVN Unity Runtime 2.6)\n- Sửa lỗi game RPG Maker XP/VX/VX Ace bị văng khi mở (cần cập nhật GVN RGSS Runtime 1.2)\n- Sửa lỗi game KiriKiri bản PC báo \"Cannot find storage startup.tjs\"\n- Sửa lỗi game RPG Maker MZ dừng khi video/âm thanh bị ngắt\n- Sửa lỗi game TyranoScript kẹt ở màn hình tải\n- Sửa lỗi một số game RPG Maker MV/MZ\n- Báo lỗi game RPG Maker MV/MZ gửi kèm thông tin âm thanh",
     "min_version_code": 0
   },
