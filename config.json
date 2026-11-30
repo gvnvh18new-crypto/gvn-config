@@ -7,12 +7,12 @@
     "link": ""
   },
   "update": {
-    "version_code": 51,
-    "version_name": "0.9.23",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.23/GVNVH18Player-0.9.23.apk",
+    "version_code": 52,
+    "version_name": "0.9.24",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.24/GVNVH18Player-0.9.24.apk",
     "size": 79850917,
-    "sha256": "64341f6942ab281d0e054af8b3a61cbefcabe114a2bafd6d8caa94524e3ad8ca",
-    "note": "- Game Unity: có nút ⌨ để hiện bàn phím nhập chữ (cần cập nhật GVN Unity Runtime 2.7)\n- Sửa lỗi game Ren'Py 8 bị đứng hình khi lưu (ví dụ AvertonMethod)\n- Hỗ trợ game Godot 3 và Godot 4 (cần cài GVN Godot Runtime)\n- Hỗ trợ Live2D cho game Ren'Py\n- Nhận diện đúng game Ren'Py 8 hơn\n- Sửa lỗi game Unity 6 không chạm/bấm được\n- Sửa lỗi game RPG Maker XP/VX/VX Ace bị văng khi mở (cần cập nhật GVN RGSS Runtime 1.2)\n- Sửa lỗi game KiriKiri bản PC báo \"Cannot find storage startup.tjs\"\n- Sửa lỗi game RPG Maker MZ dừng khi video/âm thanh bị ngắt\n- Sửa lỗi game TyranoScript kẹt ở màn hình tải\n- Sửa lỗi một số game RPG Maker MV/MZ\n- Báo lỗi game RPG Maker MV/MZ gửi kèm thông tin âm thanh",
+    "sha256": "d64dfc8e5a4a874d6294a5eae98062c26d17673454fed72f8f29f4119410e6bb",
+    "note": "- Sửa lỗi game Ren'Py 7 không vào được / văng ngay khi mở\n- Nhắc khi âm lượng đa phương tiện của máy đang tắt lúc mở game\n- Game Unity: có nút ⌨ để hiện bàn phím nhập chữ (cần cập nhật GVN Unity Runtime 2.7)\n- Sửa lỗi game Ren'Py 8 bị đứng hình khi lưu (ví dụ AvertonMethod)\n- Hỗ trợ game Godot 3 và Godot 4 (cần cài GVN Godot Runtime)\n- Hỗ trợ Live2D cho game Ren'Py\n- Nhận diện đúng game Ren'Py 8 hơn\n- Sửa lỗi game Unity 6 không chạm/bấm được\n- Sửa lỗi game RPG Maker XP/VX/VX Ace bị văng khi mở (cần cập nhật GVN RGSS Runtime 1.2)\n- Sửa lỗi game KiriKiri bản PC báo \"Cannot find storage startup.tjs\"\n- Sửa lỗi game RPG Maker MZ dừng khi video/âm thanh bị ngắt\n- Sửa lỗi game TyranoScript kẹt ở màn hình tải\n- Sửa lỗi một số game RPG Maker MV/MZ\n- Báo lỗi game RPG Maker MV/MZ gửi kèm thông tin âm thanh",
     "min_version_code": 0
   },
   "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.7/GVNUnityRuntime-2.7.0.apk",
