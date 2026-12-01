@@ -38,8 +38,28 @@
   },
   "bug_report": {
     "telegram_token": "9045167631:AAGRrREcfp1Na3wO5i4EdHec2qJnb4CUsJk",
-    "telegram_chat": "-5337369212",
-    "telegram_chat_vh": "-1005842520944"
+    "telegram_chat": "-1005745122594",
+    "telegram_chat_vh": "-1005842520944",
+    "topics": {
+      "renpy": 3,
+      "rpgm": 4,
+      "rgss": 5,
+      "kirikiri": 6,
+      "tyrano": 7,
+      "unity": 8,
+      "godot": 9,
+      "other": 10
+    },
+    "topics_vh": {
+      "renpy": 4,
+      "rpgm": 5,
+      "rgss": 6,
+      "kirikiri": 7,
+      "tyrano": 8,
+      "unity": 9,
+      "godot": 10,
+      "other": 11
+    }
   },
   "feedback": {
     "telegram_chat": "-1005792519662"
