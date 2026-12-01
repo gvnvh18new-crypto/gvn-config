@@ -7,12 +7,12 @@
     "link": ""
   },
   "update": {
-    "version_code": 53,
-    "version_name": "0.9.25",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.25/GVNVH18Player-0.9.25.apk",
+    "version_code": 54,
+    "version_name": "0.9.26",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.26/GVNVH18Player-0.9.26.apk",
     "size": 79818149,
-    "sha256": "a2d6c51553662ccf82c155e6a0afd6373b3478f6ad9afa5fbe807c34f776bfdc",
-    "note": "- Thêm mục Góp ý (Cải thiện App) trong menu ⋮ để gửi góp ý cho app\n- Sửa lỗi game Ren'Py 7 không vào được / văng ngay khi mở\n- Game Unity: có nút ⌨ để hiện bàn phím nhập chữ (cần cập nhật GVN Unity Runtime 2.7)\n- Sửa lỗi game Ren'Py 8 bị đứng hình khi lưu (ví dụ AvertonMethod)\n- Hỗ trợ game Godot 3 và Godot 4 (cần cài GVN Godot Runtime)\n- Hỗ trợ Live2D cho game Ren'Py\n- Sửa lỗi game Unity 6 không chạm/bấm được\n- Sửa lỗi game RPG Maker XP/VX/VX Ace bị văng khi mở\n- Sửa lỗi game KiriKiri bản PC báo \"Cannot find storage startup.tjs\"\n- Sửa lỗi game RPG Maker MZ dừng khi video/âm thanh bị ngắt\n- Sửa lỗi game TyranoScript kẹt ở màn hình tải\n- Sửa lỗi một số game RPG Maker MV/MZ",
+    "sha256": "1c41697c8bee773a9eb98e088b7dbeeb3854f62f36f74281b8a961992793459b",
+    "note": "- Báo lỗi game Việt hóa (thư mục có chữ GVNVH18) được gửi vào nhóm báo lỗi riêng\n- Báo lỗi được chia theo loại game (Ren'Py, RPG Maker, Unity…) trong nhóm Telegram\n- Thêm mục Góp ý (Cải thiện App) trong menu ⋮ để gửi góp ý cho app\n- Sửa lỗi game Ren'Py 7 không vào được / văng ngay khi mở\n- Game Unity: có nút ⌨ để hiện bàn phím nhập chữ (cần cập nhật GVN Unity Runtime 2.7)\n- Sửa lỗi game Ren'Py 8 bị đứng hình khi lưu (ví dụ AvertonMethod)\n- Hỗ trợ game Godot 3 và Godot 4 (cần cài GVN Godot Runtime)\n- Hỗ trợ Live2D cho game Ren'Py\n- Sửa lỗi game Unity 6 không chạm/bấm được\n- Sửa lỗi game RPG Maker XP/VX/VX Ace bị văng khi mở\n- Sửa lỗi game KiriKiri bản PC báo \"Cannot find storage startup.tjs\"\n- Sửa lỗi game RPG Maker MZ dừng khi video/âm thanh bị ngắt\n- Sửa lỗi game TyranoScript kẹt ở màn hình tải\n- Sửa lỗi một số game RPG Maker MV/MZ",
     "min_version_code": 0
   },
   "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.7/GVNUnityRuntime-2.7.0.apk",
