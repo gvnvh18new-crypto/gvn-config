@@ -38,7 +38,8 @@
   },
   "bug_report": {
     "telegram_token": "9045167631:AAGRrREcfp1Na3wO5i4EdHec2qJnb4CUsJk",
-    "telegram_chat": "-5337369212"
+    "telegram_chat": "-5337369212",
+    "telegram_chat_vh": "-1005842520944"
   },
   "feedback": {
     "telegram_chat": "-1005792519662"
