@@ -64,5 +64,11 @@
   "feedback": {
     "telegram_chat": "-1005792519662"
   },
-  "fixed_games": []
+  "fixed_games": [],
+  "machine_translate": {
+    "enabled": true,
+    "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl={sl}&tl={tl}&dt=t&q={q}",
+    "telegram_chat": "-5533654189",
+    "buy_url": "https://www.gvnvh18z.com/account/dich-may/"
+  }
 }
