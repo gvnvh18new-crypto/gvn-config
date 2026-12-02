@@ -7,12 +7,12 @@
     "link": ""
   },
   "update": {
-    "version_code": 55,
-    "version_name": "0.9.27",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.27/GVNVH18Player-0.9.27.apk",
-    "size": 79818149,
-    "sha256": "3e321e50ba7f0839bf055181fdecf0cb0725e1145b8976f65f6e61895dbce806",
-    "note": "- Sửa lỗi game Ren'Py 8 bị nhận nhầm là Ren'Py 7 (ví dụ MILF's Plaza)\n- Báo lỗi game Việt hóa (thư mục có chữ GVNVH18) được gửi vào nhóm báo lỗi riêng\n- Báo lỗi được chia theo loại game (Ren'Py, RPG Maker, Unity…) trong nhóm Telegram\n- Thêm mục Góp ý (Cải thiện App) trong menu ⋮ để gửi góp ý cho app\n- Sửa lỗi game Ren'Py 7 không vào được / văng ngay khi mở\n- Game Unity: có nút ⌨ để hiện bàn phím nhập chữ (cần cập nhật GVN Unity Runtime 2.7)\n- Sửa lỗi game Ren'Py 8 bị đứng hình khi lưu (ví dụ AvertonMethod)\n- Hỗ trợ game Godot 3 và Godot 4 (cần cài GVN Godot Runtime)\n- Hỗ trợ Live2D cho game Ren'Py\n- Sửa lỗi game Unity 6 không chạm/bấm được\n- Sửa lỗi game RPG Maker XP/VX/VX Ace bị văng khi mở\n- Sửa lỗi game KiriKiri bản PC báo \"Cannot find storage startup.tjs\"\n- Sửa lỗi game RPG Maker MZ dừng khi video/âm thanh bị ngắt\n- Sửa lỗi game TyranoScript kẹt ở màn hình tải\n- Sửa lỗi một số game RPG Maker MV/MZ",
+    "version_code": 57,
+    "version_name": "0.9.29",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.29/GVNVH18Player-0.9.29.apk",
+    "size": 80482051,
+    "sha256": "8069dd76b5bc1a6a31365ec0566b78875373e9cf05cdb1794c08025491bfbf9d",
+    "note": "🌐 Dịch máy (mới)\n- Tự dịch game tiếng Anh / Nhật / Trung sang tiếng Việt khi chơi (RPG Maker MV/MZ, Ren'Py, TyranoScript)\n- Mua mã kích hoạt một lần dùng mãi trên web gvnvh18z.com (100.000đ hoặc 100 G Coin), mua ngay trong app. Mỗi mã dùng cho 1 máy\n- Nút Dịch máy trên thanh nút: chạm để bật/tắt, giữ để xem câu gốc\n- Dịch cả màn hình game (item, menu, điện thoại, túi đồ…): bật riêng cho từng game\n🪄 Cheat miễn phí (mới)\n- Nút Cheat trong game RPG Maker MV/MZ, Ren'Py, TyranoScript\n- Sửa tiền, chỉ số, biến, túi đồ, đội; tăng tốc, đi xuyên tường, bất tử, thắng trận nhanh, dịch chuyển; nhảy cảnh, gợi ý lựa chọn (Ren'Py)…\n- Nhớ lưu game trước khi dùng Cheat\n🎮 Thanh nút trong game\n- RPG Maker / Tyrano: nút › để thu gọn, kéo để di chuyển thanh nút\n- Ren'Py: bỏ nút bàn phím, các nút tự vừa màn hình\n⚙️ Khác\n- Ren'Py: thêm \"Tiết kiệm bộ nhớ ảnh\", đỡ văng ở cảnh hoạt hình trên máy yếu\n- Báo lỗi: thêm lựa chọn \"Game bị đứng\"; game Unity đã có nút Báo lỗi\n- Sửa lỗi và cải thiện độ ổn định",
     "min_version_code": 0
   },
   "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.7/GVNUnityRuntime-2.7.0.apk",
