@@ -7,11 +7,11 @@
     "link": ""
   },
   "update": {
-    "version_code": 58,
+    "version_code": 59,
     "version_name": "0.9.30",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.30/GVNVH18Player-0.9.30.apk",
-    "size": 80490243,
-    "sha256": "4c616a65077812ec4255ee5cfe0f6de77f3232d54e173837c24004e43fdc9155",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.30-b59/GVNVH18Player-0.9.30-b59.apk",
+    "size": 80494339,
+    "sha256": "2c450a812e7a7a166fbff89abd751083fef89119b171fe3061a0559adde14a7c",
     "note": "🪄 Cheat miễn phí (mới)\n- Nút Cheat trong game RPG Maker MV/MZ, Ren'Py, TyranoScript\n- Sửa tiền, chỉ số, biến, túi đồ, đội; tăng tốc, đi xuyên tường, bất tử, thắng trận nhanh, dịch chuyển; nhảy cảnh, gợi ý lựa chọn (Ren'Py)…\n- Nhớ lưu game trước khi dùng Cheat\n🌐 Dịch máy (mới)\n- Tự dịch game tiếng Anh / Nhật / Trung sang tiếng Việt khi chơi (RPG Maker MV/MZ, Ren'Py, TyranoScript)\n- Mua mã kích hoạt một lần dùng mãi trên web gvnvh18z.com (100.000đ hoặc 100 G Coin), mua ngay trong app. Mỗi mã dùng cho 1 máy\n- Nút Dịch máy trên thanh nút: chạm để bật/tắt, giữ để xem câu gốc\n- Dịch cả màn hình game (item, menu, điện thoại, túi đồ…): bật sẵn khi dùng Dịch máy, tắt riêng được cho từng game\n🎮 Thanh nút trong game\n- RPG Maker / Tyrano: nút › để thu gọn, kéo để di chuyển thanh nút\n- Ren'Py: bỏ nút bàn phím, các nút tự vừa màn hình\n⚙️ Khác\n- Ren'Py: thêm \"Tiết kiệm bộ nhớ ảnh\", đỡ văng ở cảnh hoạt hình trên máy yếu\n- Báo lỗi: thêm lựa chọn \"Game bị đứng\"; game Unity đã có nút Báo lỗi\n- Sửa lỗi và cải thiện độ ổn định",
     "min_version_code": 0
   },
