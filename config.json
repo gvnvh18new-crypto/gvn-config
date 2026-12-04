@@ -7,16 +7,16 @@
     "link": ""
   },
   "update": {
-    "version_code": 61,
-    "version_name": "0.9.30",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.30-b61/GVNVH18Player-0.9.30-b61.apk",
-    "size": 80494339,
-    "sha256": "e187bad58459789f922357cb9055d7910059dcf657d09a08a1bfa66d652d5e2b",
-    "note": "🪄 Cheat game (mới)\n- Nút Cheat trong game RPG Maker MV/MZ, Ren'Py, TyranoScript\n- Sửa tiền, chỉ số, biến, túi đồ, đội; tăng tốc, đi xuyên tường, bất tử, thắng trận nhanh, dịch chuyển; nhảy cảnh, gợi ý lựa chọn (Ren'Py)…\n- Nhớ lưu game trước khi dùng Cheat\n🌐 Dịch máy (mới)\n- Tự dịch game tiếng Anh / Nhật / Trung sang tiếng Việt khi chơi (RPG Maker MV/MZ, Ren'Py, TyranoScript)\n- Mua mã kích hoạt trên web gvnvh18z.com, mua ngay trong app. Mỗi mã dùng cho 1 máy\n- Nút Dịch máy trên thanh nút: chạm để bật/tắt, giữ để xem câu gốc\n- Dịch cả màn hình game (item, menu, điện thoại, túi đồ…): bật sẵn khi dùng Dịch máy, tắt riêng được cho từng game\n🎮 Thanh nút trong game\n- RPG Maker / Tyrano: nút › để thu gọn, kéo để di chuyển thanh nút\n- Ren'Py: bỏ nút bàn phím, các nút tự vừa màn hình\n⚙️ Khác\n- Game Unity: giữ 2 ngón tay = giữ chuột phải (chạm nhanh 2 ngón vẫn là click chuột phải)\n- Ren'Py: thêm \"Tiết kiệm bộ nhớ ảnh\", đỡ văng ở cảnh hoạt hình trên máy yếu\n- Báo lỗi: thêm lựa chọn \"Game bị đứng\"; game Unity đã có nút Báo lỗi\n- Sửa lỗi và cải thiện độ ổn định",
+    "version_code": 62,
+    "version_name": "0.9.31",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.31app-0.9.31/GVNVH18Player-0.9.31.apk",
+    "size": 80490243,
+    "sha256": "1fe343ecd1bf1672abe0c105683b31c20377018604f7441cefa77039690ed2bf",
+    "note": "💻 Chơi các game PC khác (mới) (Hot🔥)\n- Chơi được các game PC bản Windows có .exe\n- Nút 🎮: bật bộ phím ảo (phím mũi tên hoặc W A S D, Space, Shift, Enter, Esc…), giữ để đổi bộ phím hoặc chỉnh nút\n- Nút 🖱: bật/tắt hiện con trỏ chuột, giữ để xem cách dùng chuột\n- Game bị màn đen: giữ vào game trong thư viện → \"Chế độ đồ họa\" → chọn OpenGL\n🪄 Cheat game (mới)\n- Nút Cheat trong game RPG Maker MV/MZ, Ren'Py, TyranoScript\n- Sửa tiền, chỉ số, biến, túi đồ, đội; tăng tốc, đi xuyên tường, bất tử, thắng trận nhanh, dịch chuyển; nhảy cảnh, gợi ý lựa chọn (Ren'Py)…\n- Nhớ lưu game trước khi dùng Cheat\n🌐 Dịch máy (mới)\n- Tự dịch game tiếng Anh / Nhật / Trung sang tiếng Việt khi chơi (RPG Maker MV/MZ, Ren'Py, TyranoScript)\n- Mua mã kích hoạt trên web gvnvh18z.com, mua ngay trong app. Mỗi mã dùng cho 1 máy\n- Nút Dịch máy trên thanh nút: chạm để bật/tắt, giữ để xem câu gốc\n- Dịch cả màn hình game (item, menu, điện thoại, túi đồ…): bật sẵn khi dùng Dịch máy, tắt riêng được cho từng game\n🎮 Thanh nút trong game\n- RPG Maker / Tyrano: nút › để thu gọn, kéo để di chuyển thanh nút\n- Ren'Py: bỏ nút bàn phím, các nút tự vừa màn hình\n⚙️ Khác\n- Game Unity: giữ 2 ngón tay = giữ chuột phải (chạm nhanh 2 ngón vẫn là click chuột phải)\n- Ren'Py: thêm \"Tiết kiệm bộ nhớ ảnh\", đỡ văng ở cảnh hoạt hình trên máy yếu\n- Game RPG Maker XP/VX/VX Ace hết văng khi mở (cần cập nhật GVN RGSS Runtime 1.3)   (mới)\n- Sửa Cheat Ren'Py làm văng một số game   (mới)\n- Báo lỗi: thêm mục \"Lỗi Dịch game tự động\"   (mới)\n- Trình duyệt: quảng cáo bật lên mở ở cửa sổ riêng, không làm mất trang đang xem   (mới)\n- Sửa lỗi và cải thiện độ ổn định",
     "min_version_code": 0
   },
-  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.8/GVNUnityRuntime-2.8.0.apk",
-  "rgss_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.2/GVNRgssRuntime-1.2.apk",
+  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.9/GVNPCRuntime-2.9.2.apk",
+  "rgss_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.3/GVNRgssRuntime-1.3.apk",
   "godot_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot-1.0/GVNGodotRuntime-1.0.1.apk",
   "godot3_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot3-1.1/GVNGodot3Runtime-1.1.apk",
   "rgss_rtp": {
@@ -68,7 +68,7 @@
   "machine_translate": {
     "enabled": true,
     "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl={sl}&tl={tl}&dt=t&q={q}",
-    "telegram_chat": "-5533654189",
+    "telegram_chat": "-1005911601876",
     "buy_url": "https://www.gvnvh18z.com/my-account/dich-may/"
   }
 }
