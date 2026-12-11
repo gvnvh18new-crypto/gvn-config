@@ -7,16 +7,16 @@
     "link": ""
   },
   "update": {
-    "version_code": 66,
-    "version_name": "0.9.35",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.35/GVNVH18Player-0.9.35.apk",
-    "size": 81723060,
-    "sha256": "e068626a8a1ca147c71b44a7054cc6e5f2de6d3a80c59def11199576a7d66cda",
-    "note": "🆕 Mới trong bản này\n- 🔔 Thông báo game mới: web đăng game mới hoặc báo cập nhật game là điện thoại nhận thông báo, bấm vào mở ngay bài viết. Tắt/bật trong Cài đặt → \"Thông báo khi web có game mới\". Màn hình khóa không hiện tên game\n- Cheat RPG Maker: sửa lỗi bảng Cheat tràn màn hình, mất nút ✕ (không đóng được) ở một số game; nút ✕ chuyển sang bên trái\n- Cheat Ren'Py: bỏ mục \"Nhảy cảnh\" (hay làm kẹt hình ảnh cảnh cũ)\n- Sửa lỗi và cải thiện độ ổn định\n💻 Chơi các game PC khác (Hot🔥)\n- Chơi được các game PC bản Windows có .exe\n- Nút 🎮: bật bộ phím ảo (phím mũi tên hoặc W A S D, Space, Shift, Enter, Esc…), giữ để đổi bộ phím hoặc chỉnh nút\n- Nút 🖱: bật/tắt hiện con trỏ chuột, giữ để xem cách dùng chuột\n- Máy yếu bị giật: giữ vào game trong thư viện → \"Hiệu năng thấp (540p)\"\n💾 Xuất / nhập save\n- Giữ vào game trong thư viện → \"Xuất save\" để lưu save ra file .zip, gửi sang máy khác hoặc giữ lại khi cài lại app\n- \"Nhập save\": chọn file .zip đã xuất, hoặc save chép từ bản PC (.rpgsave, .rmmzsave, .save, thư mục save…)\n- Save hiện tại được tự sao lưu trước khi nhập\n- Dùng cho game RPG Maker MV/MZ, Ren'Py, KiriKiri, TyranoScript, HTML5\n🪄 Cheat game\n- Nút Cheat trong game RPG Maker MV/MZ, Ren'Py, TyranoScript\n- Sửa tiền, chỉ số, biến, túi đồ, đội; tăng tốc, đi xuyên tường, bất tử, thắng trận nhanh, dịch chuyển; gợi ý lựa chọn (Ren'Py)…\n- Nhớ lưu game trước khi dùng Cheat\n🌐 Dịch máy\n- Tự dịch game tiếng Anh / Nhật / Trung sang tiếng Việt khi chơi (RPG Maker MV/MZ, Ren'Py, TyranoScript)\n- Mua mã kích hoạt trên web gvnvh18z.com, mua ngay trong app. Mỗi mã dùng cho 1 máy\n- Nút Dịch máy trên thanh nút: chạm để bật/tắt, giữ để xem câu gốc\n- Dịch cả màn hình game (item, menu, điện thoại, túi đồ…): bật sẵn khi dùng Dịch máy, tắt riêng được cho từng game\n🎮 Thanh nút trong game\n- RPG Maker / Tyrano: nút › để thu gọn, kéo để di chuyển thanh nút\n- Ren'Py: bỏ nút bàn phím, các nút tự vừa màn hình\n⚙️ Khác\n- Ren'Py: thêm \"Tiết kiệm bộ nhớ ảnh\", đỡ văng ở cảnh hoạt hình trên máy yếu\n- Game RPG Maker XP/VX/VX Ace hết văng khi mở (cần GVN RGSS Runtime 1.3)\n- Trình duyệt: quảng cáo bật lên mở ở cửa sổ riêng, không làm mất trang đang xem\n- Sửa lỗi và cải thiện độ ổn định",
+    "version_code": 67,
+    "version_name": "0.9.36",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.36/GVNVH18Player-0.9.36.apk",
+    "size": 81772606,
+    "sha256": "d0c53d9be07ac2a91cc2fdcbef4dc977e25d2433d5c4905b901547628a921943",
+    "note": "🆕 Mới trong bản này\n- 🎨 Cập nhật giao diện mới.\n- 🛠️ Tùy chỉnh game cho game PC / Unity (giống Winlator Ludashi): chỉnh riêng từng game độ phân giải, chế độ đồ họa DirectX (DXVK 2.4 / DXVK 1.10 / OpenGL), driver Vulkan / OpenGL, Box64, giới hạn FPS, hiện FPS, số nhân CPU, âm thanh, ngôn ngữ hệ thống. Mục nào cũng có \"Tự động\" và nút \"Khôi phục mặc định\".\n  - Vào: giữ tên game → 🛠️ Tùy chỉnh game.\n  - Game thoát ngay sau khi đổi tùy chỉnh: app hỏi để quay về Tự động.\n🔧 Sửa lỗi\n- Sửa bảng Cheat và Dịch game tự động bị văng ở một số game Ren'Py (ví dụ LordKing).\n- Sửa GVN PC Runtime văng ngay khi mở game ở một số máy.\n- Sửa GVN PC Runtime văng khi thoát game sớm, hoặc khi thoát lúc đang chuẩn bị game.\n- Sửa văng khi game mở đường link mà máy không có trình duyệt.\n⚠️ Lưu ý: bản này cần cập nhật GVN PC Runtime lên 2.9.5. App sẽ tự nhắc khi bạn mở game PC / Unity.",
     "min_version_code": 0
   },
-  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.9.4/GVNPCRuntime-2.9.4.apk",
-  "rgss_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.3/GVNRgssRuntime-1.3.apk",
+  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.9.5/GVNPCRuntime-2.9.5.apk",
+  "rgss_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.4/GVNRGSSRuntime-1.4.apk",
   "godot_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot-1.0/GVNGodotRuntime-1.0.1.apk",
   "godot3_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot3-1.1/GVNGodot3Runtime-1.1.apk",
   "rgss_rtp": {
