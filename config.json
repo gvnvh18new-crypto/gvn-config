@@ -7,15 +7,15 @@
     "link": ""
   },
   "update": {
-    "version_code": 68,
-    "version_name": "0.9.37",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.37/GVNVH18Player-0.9.37.apk",
+    "version_code": 69,
+    "version_name": "0.9.38",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.38/GVNVH18Player-0.9.38.apk",
     "size": 81776702,
-    "sha256": "26991394393d304db771f063564fc6df4e0c87532c70630b60092804fef85371",
-    "note": "🆕 Mới\n- Game PC/Unity: dùng chuột được khi đang bật nút ảo (vừa giữ phím di chuyển vừa bấm / kéo chuột).\n- Bộ nút \"Phím W A S D\": giữ nút R-click rồi kéo để xoay camera; thêm nút chuột giữa (M-click).\n- Game PC/Unity bị văng: hiện thông báo cấu hình máy và cách khắc phục; máy chưa đủ cấu hình được cảnh báo trước khi mở game.\n\n🔧 Sửa lỗi\n- Game RPG Maker XP / VX / VX Ace: sửa lỗi báo \"Could not detect an available audio device\" rồi thoát, và lỗi mất tiếng.\n- Sửa lỗi app tự thoát khi tải game xong lúc đang ở ngoài app (Android 12 trở lên).\n- Sửa lỗi văng khi mở lại game PC/Unity.\n\n⚠️ Lưu ý: cần cập nhật GVN PC Runtime 2.9.6 và GVN RGSS Runtime 1.5 (app sẽ tự nhắc).",
+    "sha256": "3df092b09ad375ef79ff03e9b99a7f2dcf3f848fd3a74680380fa3956a5e3e88",
+    "note": "🆕 Mới\n- Game PC/Unity: dùng chuột được khi đang bật nút ảo (vừa giữ phím di chuyển vừa bấm / kéo chuột).\n- Bộ nút \"Phím W A S D\": thêm nút Xoay (giữ rồi kéo để xoay camera, chạm = chuột phải) và nút Giữa (chuột giữa, có hình con chuột); bỏ nút R-click.\n- Sắp xếp nút ngay trong game: giữ nút 🎮 → \"Sắp xếp nút\" để kéo thả, đổi cỡ, ẩn nút; bấm \"Mặc định\" để trả về như cũ.\n- Game PC/Unity bị văng: hiện thông báo cấu hình máy và cách khắc phục; máy chưa đủ cấu hình được cảnh báo trước khi mở game.\n\n🔧 Sửa lỗi\n- Game RPG Maker XP / VX / VX Ace: sửa lỗi báo \"Could not detect an available audio device\" rồi thoát, và lỗi mất tiếng.\n- Sửa lỗi app tự thoát khi tải game xong lúc đang ở ngoài app (Android 12 trở lên).\n- Sửa lỗi văng khi mở lại game PC/Unity.\n\n⚠️ Lưu ý: cần cập nhật GVN PC Runtime 2.9.7 và GVN RGSS Runtime 1.5 (app sẽ tự nhắc).",
     "min_version_code": 0
   },
-  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.9.6/GVNPCRuntime-2.9.6.apk",
+  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.9.7/GVNPCRuntime-2.9.7.apk",
   "rgss_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.5/GVNRGSSRuntime-1.5.apk",
   "godot_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot-1.0/GVNGodotRuntime-1.0.1.apk",
   "godot3_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot3-1.1/GVNGodot3Runtime-1.1.apk",
