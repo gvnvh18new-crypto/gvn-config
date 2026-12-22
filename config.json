@@ -7,18 +7,18 @@
     "link": ""
   },
   "update": {
-    "version_code": 69,
-    "version_name": "0.9.38",
-    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.38/GVNVH18Player-0.9.38.apk",
-    "size": 81776702,
-    "sha256": "3df092b09ad375ef79ff03e9b99a7f2dcf3f848fd3a74680380fa3956a5e3e88",
-    "note": "🆕 Mới\n- Game PC/Unity: dùng chuột được khi đang bật nút ảo (vừa giữ phím di chuyển vừa bấm / kéo chuột).\n- Bộ nút \"Phím W A S D\": thêm nút Xoay (giữ rồi kéo để xoay camera, chạm = chuột phải) và nút Giữa (chuột giữa, có hình con chuột); bỏ nút R-click.\n- Sắp xếp nút ngay trong game: giữ nút 🎮 → \"Sắp xếp nút\" để kéo thả, đổi cỡ, ẩn nút; bấm \"Mặc định\" để trả về như cũ.\n- Game PC/Unity bị văng: hiện thông báo cấu hình máy và cách khắc phục; máy chưa đủ cấu hình được cảnh báo trước khi mở game.\n\n🔧 Sửa lỗi\n- Game RPG Maker XP / VX / VX Ace: sửa lỗi báo \"Could not detect an available audio device\" rồi thoát, và lỗi mất tiếng.\n- Sửa lỗi app tự thoát khi tải game xong lúc đang ở ngoài app (Android 12 trở lên).\n- Sửa lỗi văng khi mở lại game PC/Unity.\n\n⚠️ Lưu ý: cần cập nhật GVN PC Runtime 2.9.7 và GVN RGSS Runtime 1.5 (app sẽ tự nhắc).",
+    "version_code": 70,
+    "version_name": "0.9.39",
+    "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/app-0.9.39/GVNVH18Player-0.9.39.apk",
+    "size": 81805710,
+    "sha256": "49c369efccd352fc0bb824d499cffbeb16b0ba5430ac34034e5af9e89fc8c40a",
+    "note": "🆕 Mới\n- Ngụy trang app: Cài đặt → Bảo mật → bật \"Ngụy trang app\" để đổi tên và biểu tượng ngoài màn hình chính: GVNVH18 Player → Học tập, PC Runtime → Từ điển, RGSS Runtime → Ghi chú, Godot Runtime → Máy tính, Godot 3 Runtime → Lịch.\n- Link Google Drive / MEGA tự mở bằng trình duyệt của máy để đăng nhập và tải không bị giới hạn. Tải xong vào Thêm game → Từ file nén.\n- Game PC/Unity: bỏ cảnh báo cấu hình máy khi mở game, chỉ báo khi game bị văng.\n\n🔧 Sửa lỗi\n- Game PC/Unity: sửa lỗi không vào được game bị hiện cảnh báo.\n- Game RPG Maker XP / VX / VX Ace: sửa lỗi văng ngay khi mở game.\n- Sửa lỗi giải nén file .7z (báo lỗi dù file không hỏng, văng khi giải nén file lớn).\n- Game Ren'Py đời cũ (vd. Summertime Saga): sửa lỗi không vào được game.\n\n⚠️ Lưu ý\n- Sau khi cập nhật, biểu tượng app ngoài màn hình chính có thể bị gỡ một lần, hãy kéo lại từ danh sách app.\n- Cần cập nhật GVN RGSS Runtime 1.6 (app sẽ tự nhắc).\n- Lần đầu mở game Ren'Py sau khi cập nhật sẽ chậm hơn một chút.",
     "min_version_code": 0
   },
-  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.9.7/GVNPCRuntime-2.9.7.apk",
-  "rgss_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.5/GVNRGSSRuntime-1.5.apk",
-  "godot_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot-1.0/GVNGodotRuntime-1.0.1.apk",
-  "godot3_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot3-1.1/GVNGodot3Runtime-1.1.apk",
+  "unity_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/unity-2.9.8/GVNPCRuntime-2.9.8.apk",
+  "rgss_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.6/GVNRGSSRuntime-1.6.apk",
+  "godot_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot-1.0.2/GVNGodotRuntime-1.0.2.apk",
+  "godot3_runtime_url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/godot3-1.2/GVNGodot3Runtime-1.2.apk",
   "rgss_rtp": {
     "xp": {
       "url": "https://github.com/gvnvh18new-crypto/gvn-config/releases/download/rgss-1.0/rgss-rtp-xp.zip",
